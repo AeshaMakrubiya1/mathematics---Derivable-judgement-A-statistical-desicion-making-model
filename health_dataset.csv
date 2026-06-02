@@ -1,0 +1,201 @@
+record_id,age_group,age,weight,gender,region,smoking_status,exercise_frequency,bmi,blood_pressure,diabetes,hypertension,cholesterol_level,glucose_level,visit_date
+202895d0-56c7-488b-8bdf-2652301834da,46-60,49,73,Other,West,Smoker,Daily,27.92,169.18,True,True,239.74,180.21,2025-03-04
+af9d83f3-09ff-407c-90fc-bcab7ca28ce8,46-60,60,98,Female,East,Former Smoker,Rarely,25.26,110.24,True,False,165.29,117.57,2025-05-15
+809d60a0-a270-4db6-b9ed-8e07ed050c41,18-25,18,106,Male,South,Non-Smoker,Daily,25.86,133.68,True,False,247.5,133.98,2025-04-20
+9f2fc0c7-b532-4e00-bd6d-09876b341ff1,26-35,28,54,Other,North,Former Smoker,Never,32.12,117.7,True,False,222.23,70.62,2025-04-05
+897500cf-98b4-4f3e-8acf-bb6f49f6d0cb,60+,70,54,Female,East,Smoker,Never,27.21,179.11,False,False,174.06,159.89,2026-01-27
+9c732ac3-ff61-49bb-b25e-2a945a9cc087,46-60,48,106,Male,West,Non-Smoker,Rarely,28.58,113.85,True,False,184.35,195.75,2025-12-10
+ef4b8838-71d1-4936-b9d4-0e232f2c6775,46-60,49,46,Other,East,Non-Smoker,Daily,23.95,97.37,False,True,277.7,178.73,2025-10-11
+bc352765-df19-47f3-bcfd-2a8302e0a2db,26-35,34,58,Male,North,Former Smoker,Rarely,20.59,172.55,False,True,239.36,90.15,2025-06-25
+3e5ce4d0-49a4-4795-9669-a78dc90abf09,60+,70,51,Male,South,Former Smoker,Daily,31.16,153.59,False,False,217.75,116.97,2025-03-27
+0eadf376-d56a-4f82-b2d2-ef3f17a7ce8c,60+,76,82,Other,East,Non-Smoker,Never,33.64,177.46,True,False,178.65,151.93,2025-08-17
+c48d176b-8df6-4fd8-8bda-d85487a7fb0a,60+,71,63,Other,South,Former Smoker,Daily,19.49,164.21,False,True,168.6,153.96,2025-07-31
+f4b6b53f-5f38-4d93-aeaa-ad6dc1e6f083,18-25,19,54,Male,South,Non-Smoker,Daily,22.39,152.51,False,True,165.18,183.14,2025-06-12
+69535106-564e-4326-83ea-f578ee1131d3,60+,75,71,Male,East,Non-Smoker,Never,34.63,92.99,False,False,270.48,169.16,2025-07-13
+6e324027-1d8a-4d21-8dcf-22c2e06496a5,36-45,44,73,Male,North,Non-Smoker,Rarely,22.41,179.93,False,True,194.47,165.82,2026-01-06
+77d4b8e8-65e8-44aa-af89-76a5e3d24e64,18-25,23,57,Other,North,Non-Smoker,Daily,21.15,157.49,False,True,170.19,140.9,2025-06-14
+694f958b-761e-4ef4-8e82-dee241f25989,36-45,41,86,Male,South,Non-Smoker,Daily,19.74,117.0,False,True,182.92,119.31,2025-11-03
+9e012b0c-9c97-4a5a-9400-561e5a0fb7f5,26-35,35,78,Male,South,Smoker,Rarely,34.39,111.38,True,True,298.58,104.18,2025-03-01
+fbafeda5-365d-4e33-89eb-a92b55a5b121,18-25,24,98,Other,West,Smoker,Never,25.78,98.19,True,False,270.21,197.92,2026-01-10
+bece356b-e1a3-4dc5-9280-ab339d584f90,46-60,58,96,Female,West,Former Smoker,Never,32.11,92.25,False,False,275.28,101.15,2025-03-15
+95fbe8dd-1d14-4513-83d4-d95c88832914,18-25,25,87,Female,South,Non-Smoker,Daily,32.7,91.46,True,False,218.42,140.57,2025-11-19
+54b77430-e445-4f94-8b4e-fbf93331e4dd,26-35,29,48,Other,West,Non-Smoker,Rarely,31.5,125.43,False,True,201.55,151.34,2025-11-09
+974c0cfc-006c-4a4b-9bf9-770f3897c438,36-45,42,55,Female,South,Non-Smoker,Weekly,26.85,159.02,False,False,192.37,107.35,2025-10-28
+bbd6fa23-efe6-4e3a-97f5-f35321209eb7,36-45,37,76,Female,East,Smoker,Rarely,25.08,113.75,True,False,157.51,174.35,2025-04-25
+a07d5398-277a-4d55-ac2e-a8470cc33452,18-25,19,104,Other,West,Former Smoker,Daily,21.47,115.03,False,False,295.85,140.82,2025-06-07
+3598ef8c-b3e2-45cf-a2fa-e0ae6ed6c54b,60+,66,66,Female,East,Smoker,Daily,29.14,157.58,True,True,272.07,199.14,2025-06-28
+0d044058-03fa-49df-b8cb-825ccb485932,46-60,53,89,Male,South,Non-Smoker,Rarely,24.4,145.86,False,False,151.13,124.87,2025-06-14
+dc97dfa2-caed-4171-a058-aaca2183a623,60+,78,107,Male,West,Smoker,Rarely,20.13,105.19,False,True,267.75,130.98,2025-07-02
+bd025927-88b1-48f2-92d0-ddc3927386ab,36-45,37,50,Female,South,Smoker,Rarely,22.17,108.43,True,False,160.96,120.52,2025-08-28
+5d8e3783-157b-4caa-af9e-5f30ccd5dd06,46-60,58,51,Male,South,Smoker,Rarely,22.28,91.35,True,False,234.15,76.09,2025-07-01
+ddbd37b8-cd9d-4f3e-8361-f7eb1deb506b,26-35,28,64,Male,South,Former Smoker,Rarely,21.52,120.28,False,True,158.15,154.84,2025-07-27
+7cd46e18-0359-4861-a9c6-8a256b9eae81,26-35,34,64,Other,North,Smoker,Never,20.29,143.15,False,False,219.57,88.37,2025-06-24
+1c47a2c2-bee8-4cc3-bfb0-b7bed0686cb3,46-60,48,98,Male,North,Smoker,Never,30.99,122.87,False,True,293.4,163.95,2026-02-04
+bd17048a-ba37-4ad4-b9c7-d14286caa5ac,18-25,22,68,Female,West,Smoker,Daily,23.85,175.22,True,False,193.72,173.96,2025-12-22
+1042e84e-472d-4d5e-90ec-48f5c7611cb2,26-35,31,48,Female,North,Former Smoker,Never,34.3,146.94,True,True,181.35,76.03,2025-11-16
+d67feb05-b1a5-4e15-8f8b-8266ccb432f9,60+,62,108,Other,North,Former Smoker,Weekly,31.64,154.35,False,False,238.42,129.93,2025-11-11
+4187c557-19c6-4b99-81c3-c2f607c96be6,60+,69,103,Other,West,Former Smoker,Never,21.86,108.27,True,True,157.76,75.67,2026-01-01
+fc70c3f4-9f5c-4349-920e-4fd2a81a02a3,60+,62,60,Male,East,Smoker,Never,22.23,177.42,False,False,172.92,194.81,2025-03-24
+03c66b73-326a-45d2-8a24-3f41df2ea75f,60+,74,74,Female,West,Smoker,Never,23.61,130.34,False,False,218.87,104.01,2025-07-27
+4826b704-2d37-4832-8afb-36d544f9129e,60+,75,77,Male,West,Non-Smoker,Never,23.8,96.89,False,True,270.5,181.48,2025-04-13
+b4970670-6ef9-4953-aa23-6ab5c69baa0a,60+,64,82,Male,West,Non-Smoker,Daily,26.42,91.25,False,True,276.71,184.23,2025-02-24
+57d49c1c-9c7c-4507-86d6-9ab7db855773,46-60,60,88,Female,South,Smoker,Rarely,31.88,129.56,True,True,264.98,89.09,2026-01-18
+d37697f6-6cc3-4df2-9048-eb52f365502e,26-35,33,55,Female,North,Smoker,Daily,34.19,146.16,True,False,200.88,185.91,2025-03-04
+e5823596-5b18-4dd0-951b-fbe9f1ccb744,36-45,38,74,Male,West,Smoker,Daily,21.22,108.74,True,False,196.45,102.38,2025-09-03
+e8fcb196-777e-41f0-bfd2-d5d16fe5a23e,18-25,20,69,Other,South,Smoker,Rarely,32.01,160.91,True,False,212.95,131.67,2025-12-29
+a852fa11-8ac8-4a7a-a5a9-707ad918c9e6,26-35,34,71,Male,West,Smoker,Daily,30.48,97.96,False,True,239.1,84.48,2025-05-09
+39ca5f61-cdd5-4551-9f02-cfa847cfe7af,18-25,22,74,Male,West,Non-Smoker,Never,32.61,174.88,True,True,250.4,116.6,2025-04-27
+f7431009-8618-4375-b6a4-675f3c807230,36-45,40,109,Other,South,Smoker,Daily,30.77,157.77,False,True,195.06,152.98,2025-11-05
+7daf98d8-0798-4426-8dbd-cf68caa98ed5,46-60,57,89,Other,West,Smoker,Daily,27.89,104.37,False,False,251.49,128.04,2025-10-16
+6dfb5bd2-7387-4ce1-85b8-e8863da3a94c,46-60,49,105,Other,East,Smoker,Never,18.66,176.33,True,False,181.14,172.24,2025-12-10
+db0c3d0a-3717-4e8e-84ff-bae36c4c0d10,36-45,37,78,Female,South,Former Smoker,Weekly,25.62,131.58,False,True,251.23,186.19,2025-07-27
+4b6ce3bd-504e-49b2-94d3-500148588c9c,60+,70,74,Other,West,Smoker,Daily,26.08,93.84,False,False,294.17,94.4,2025-04-11
+7b121ae3-5fe6-4cfb-ae38-944e8996b095,18-25,25,62,Other,North,Smoker,Daily,22.19,98.84,False,True,207.84,91.35,2025-03-30
+d0877155-89b9-4d49-85cd-0aa2d50587db,26-35,29,77,Other,West,Non-Smoker,Weekly,24.5,107.39,True,True,244.3,199.95,2025-05-22
+ac1d5eeb-269f-4f8e-93e2-8edc8c44f10a,26-35,31,66,Female,West,Former Smoker,Rarely,19.31,144.55,False,True,171.7,147.33,2025-03-01
+df1a9d9c-a515-467c-afe3-fc48d60abdba,46-60,47,106,Other,East,Non-Smoker,Weekly,20.36,162.96,False,True,155.6,159.6,2025-09-09
+86c4abbe-56db-4bf9-ba96-8a261f741b6f,60+,69,59,Other,East,Non-Smoker,Weekly,28.39,165.36,False,False,254.54,81.66,2025-04-04
+56613628-952d-44ed-b89d-690e57b49f24,18-25,20,67,Female,West,Smoker,Rarely,26.11,97.11,False,False,232.36,101.35,2025-05-11
+e12879e9-580f-4984-b99c-754be33728f1,26-35,31,80,Other,East,Smoker,Weekly,21.71,97.67,False,False,200.96,164.8,2025-04-04
+d0e2e401-043c-4c63-87db-d2b0d1203413,46-60,54,64,Other,South,Smoker,Never,27.98,108.51,True,True,169.49,109.59,2026-02-12
+586f6d85-9465-4d1a-8b3c-737a134142ae,36-45,38,61,Female,North,Former Smoker,Rarely,32.69,96.51,False,False,259.31,103.52,2025-08-22
+a0648a43-561b-4ded-bee1-265be1609999,46-60,60,66,Male,East,Non-Smoker,Rarely,24.89,143.28,True,True,283.11,147.47,2025-09-17
+fddbaee7-cc08-465c-86c9-febc33d4bf27,26-35,35,91,Other,East,Former Smoker,Rarely,19.23,152.1,False,False,232.27,180.26,2026-02-17
+43a53ee4-2354-4de2-92bb-78aa5960a479,26-35,26,108,Male,West,Former Smoker,Never,18.72,168.67,True,True,182.18,113.88,2025-03-20
+1f83d0a3-5244-4ac7-8ec9-f4c58a20d7c1,60+,75,84,Male,North,Former Smoker,Never,21.22,163.54,False,False,170.23,90.12,2025-06-10
+e4a827f1-b280-4c46-90f4-0d01c6f7c1cf,26-35,34,76,Male,North,Former Smoker,Never,18.12,97.92,False,True,204.18,82.36,2025-05-06
+e6e59568-b79c-412d-9cdd-5cb6c30a0540,60+,65,56,Male,North,Smoker,Rarely,32.41,104.07,False,False,181.14,160.34,2025-07-01
+e39864c8-27fd-44cf-815b-cdc88d641e35,36-45,38,65,Female,West,Smoker,Rarely,26.27,147.8,False,False,158.69,143.94,2025-09-16
+eb0bc653-3e2b-43d8-b708-123151df897b,60+,70,96,Female,North,Non-Smoker,Never,19.55,96.56,False,True,260.74,115.28,2025-04-07
+d22dd119-3cb9-45d3-b101-ea4a20faa5ca,26-35,32,84,Female,North,Former Smoker,Rarely,30.93,109.31,True,False,234.51,141.32,2025-10-07
+24834032-73c5-491e-8958-f037d4331b4a,60+,71,95,Other,West,Non-Smoker,Weekly,27.93,129.67,False,True,231.21,100.49,2026-02-15
+5c4b1fcb-9d85-4ad5-865d-4184fc0de41f,26-35,31,98,Other,North,Smoker,Weekly,29.69,141.44,False,False,260.14,133.6,2025-03-26
+e2081ef7-9080-4aa1-95b0-900203f20ef0,26-35,31,102,Other,East,Smoker,Daily,28.31,163.94,True,True,286.39,106.95,2025-10-05
+03c97a18-2c82-4edd-98cc-2c1daa743e50,60+,63,78,Female,North,Non-Smoker,Weekly,22.86,104.83,False,True,287.21,80.66,2026-01-18
+795d4031-7708-492f-83f0-3c6d2db54d7a,46-60,54,104,Female,West,Smoker,Rarely,19.62,118.93,True,True,239.58,144.49,2025-04-01
+e432d9d8-baf6-4047-8298-be86f175d4ff,18-25,23,107,Other,North,Smoker,Rarely,33.22,107.76,False,False,235.76,73.3,2025-11-26
+e85ff4fb-7eb8-42b1-85b6-570d299e2c4c,60+,73,95,Other,North,Smoker,Rarely,25.34,151.85,True,False,273.15,98.28,2025-03-16
+9965fdf9-977a-4f33-90c9-cde4a8ef71e3,46-60,54,109,Other,South,Smoker,Daily,32.41,165.72,False,True,186.32,158.13,2025-09-02
+9551e766-bb24-4425-965b-85c469f4d37b,46-60,55,91,Male,North,Non-Smoker,Daily,22.06,125.53,False,True,186.17,159.25,2025-07-24
+3a21b1b4-9115-4a72-9c2b-3d4c7b6e69b6,60+,68,52,Female,East,Non-Smoker,Weekly,18.26,126.83,True,False,269.57,83.78,2025-10-09
+13caa29e-2766-4276-816d-1dcc5f37fb4d,60+,64,100,Male,East,Non-Smoker,Rarely,24.0,103.79,True,True,159.71,161.94,2025-11-17
+9afb9df9-db1f-45c2-ada9-a361bfe61b46,60+,64,84,Male,East,Non-Smoker,Daily,24.78,134.21,True,True,272.98,181.46,2025-08-16
+0563207d-2075-4a76-9047-410e463668b6,18-25,21,85,Female,North,Former Smoker,Never,30.17,164.41,True,True,233.01,167.06,2025-09-16
+b88732fe-a426-4639-b041-879b70fa0d14,18-25,21,51,Female,South,Non-Smoker,Daily,20.55,172.0,False,False,244.33,77.05,2025-07-16
+4eff7eae-2de8-4971-b7d9-9a1c21fdda7f,46-60,59,69,Other,North,Former Smoker,Weekly,26.98,109.68,False,False,265.39,118.81,2025-10-05
+280dc52c-362c-4ac5-a496-5c9704b58ce9,46-60,46,72,Other,South,Non-Smoker,Daily,32.44,104.67,False,False,292.85,99.92,2025-04-17
+8fc9b4e6-208f-47b9-b9b9-f9d14cd5f8c2,46-60,54,61,Male,North,Non-Smoker,Rarely,32.04,169.82,True,False,224.03,109.27,2025-10-08
+a77e9c0d-018d-4766-be52-398a1419d8fe,18-25,21,62,Male,East,Smoker,Daily,18.05,172.67,True,False,211.4,124.71,2025-12-13
+0dffd9d6-e292-46d8-98aa-d432f56f10a8,60+,66,104,Other,West,Former Smoker,Daily,21.23,97.2,True,False,276.58,122.27,2025-06-18
+4cd8cfae-aa1b-4bdc-bb8c-5a611108364d,36-45,38,83,Female,West,Smoker,Rarely,30.02,179.95,True,False,243.37,127.16,2025-04-11
+6335ce3a-6b78-40da-b713-6fbc9a142758,36-45,45,46,Other,East,Smoker,Daily,34.44,172.64,True,True,252.09,195.22,2025-10-16
+846b5b98-8ce7-4e6d-8397-0852ab406954,60+,63,88,Other,North,Non-Smoker,Never,31.21,153.05,False,True,188.77,117.16,2025-07-10
+03ef6927-44c2-4cb9-8473-57b9fc022aab,60+,61,63,Other,South,Former Smoker,Never,31.16,144.35,True,True,208.65,86.41,2025-03-24
+2ae231f2-b640-442b-8296-2b68d4aaf354,46-60,48,49,Male,East,Former Smoker,Rarely,33.87,98.59,False,True,270.46,173.35,2025-03-31
+ea8d2d8c-dda8-4caf-9b4b-d82e17d648b4,60+,78,79,Female,West,Former Smoker,Weekly,33.66,109.98,True,True,277.61,185.26,2025-10-20
+118a3eec-b461-468f-be71-a3622def7726,46-60,55,107,Male,South,Non-Smoker,Weekly,26.07,92.22,False,False,295.49,164.06,2025-11-26
+a0e0618c-d453-44e6-91ae-8c0cd8ed5706,46-60,55,62,Male,West,Former Smoker,Never,28.9,146.3,True,False,272.7,92.7,2025-05-17
+95c481ed-c912-4d3b-b828-a423579bbaa1,26-35,30,94,Male,South,Smoker,Weekly,24.99,139.18,True,False,257.16,90.77,2025-09-26
+13745083-0575-4c8e-8a5a-c92bc60e898b,26-35,26,75,Other,South,Former Smoker,Weekly,34.97,124.93,True,True,294.59,130.31,2025-08-09
+6d703d8b-165e-481f-8351-1022574c5caa,60+,79,51,Other,West,Non-Smoker,Never,20.33,95.43,True,False,253.88,74.83,2025-12-19
+5f6f9f05-53fb-4e44-a7b3-57b5b4389fe7,60+,65,68,Male,East,Former Smoker,Weekly,32.52,136.6,False,True,283.86,142.71,2025-09-30
+5ace3c33-1271-454e-8cce-b2196ae6258b,26-35,34,102,Male,West,Former Smoker,Weekly,33.09,112.58,False,True,172.85,163.8,2025-12-24
+79f9e776-6cf1-4b3b-a15b-2822debe971a,36-45,40,48,Female,North,Former Smoker,Rarely,34.09,133.51,False,True,290.41,141.87,2025-07-19
+4732e1fb-61d1-4cbb-a632-9201893a2bfe,60+,66,107,Male,North,Former Smoker,Weekly,26.03,152.82,False,False,205.92,183.21,2026-01-17
+e65c0a9b-624f-47ef-a27c-556df99770a1,26-35,35,76,Female,West,Former Smoker,Never,24.15,123.27,False,False,239.93,183.44,2025-09-10
+11eeaa4d-7d57-435c-9333-7f940b6fd323,60+,67,98,Male,North,Smoker,Weekly,20.07,162.97,True,False,238.15,154.76,2025-05-18
+195895a5-3f27-48ee-a005-b0c3cca71011,46-60,58,60,Male,South,Smoker,Daily,32.39,157.49,True,False,190.19,152.93,2025-09-05
+a500a25c-8a38-4183-9ef8-10ec07a00d42,60+,71,79,Other,West,Smoker,Weekly,22.2,99.13,True,False,270.61,169.36,2025-03-29
+678bff29-cee2-4c60-88a0-fc395a8e196b,46-60,55,76,Other,North,Non-Smoker,Weekly,23.69,117.44,False,False,190.26,83.66,2025-08-17
+311f0e37-ef1e-43d7-ae16-6dca1ade18a8,60+,68,99,Female,East,Former Smoker,Weekly,23.84,176.71,False,False,242.81,166.53,2026-01-27
+4854026c-9165-440f-9662-b15bae78fa7d,46-60,50,57,Male,North,Former Smoker,Rarely,21.04,172.84,False,True,221.65,181.67,2025-06-02
+5ab45994-f26b-444f-b137-76e81223d1d0,26-35,30,79,Male,North,Smoker,Daily,21.3,103.39,True,False,169.24,98.95,2025-07-24
+4c4a7580-2b8d-4c4a-a15b-e287068da27d,26-35,35,51,Other,East,Smoker,Daily,32.1,165.2,True,True,231.42,194.08,2026-02-17
+645d08c0-a221-4473-8c4d-2758a847a4d6,46-60,54,53,Male,North,Former Smoker,Rarely,27.23,127.17,False,False,160.49,79.6,2025-11-01
+0f817b32-928a-48d7-8be0-579512cdd37a,26-35,32,94,Other,South,Former Smoker,Weekly,33.11,171.19,False,False,266.7,128.39,2026-01-13
+d205f280-a5f6-434f-8812-5bc1fef6196e,60+,74,97,Other,East,Smoker,Weekly,18.29,133.13,False,True,233.76,89.05,2025-09-07
+02ea06ff-8ec7-46c7-8376-b8000929a6a4,60+,74,79,Male,West,Former Smoker,Daily,20.94,135.56,False,True,223.6,84.4,2025-09-30
+c40d531a-afc4-4a07-9e0a-6b8b289de4de,46-60,56,72,Male,South,Non-Smoker,Rarely,31.07,157.13,False,True,237.31,164.47,2025-05-06
+d1025434-e9b8-4d13-84de-e02a69ccebfa,26-35,34,93,Other,North,Non-Smoker,Daily,32.57,141.61,False,False,195.46,196.92,2025-12-24
+4d1e8606-b2bc-409b-96c0-d126519bf481,18-25,21,88,Other,West,Former Smoker,Daily,34.58,142.66,False,False,290.82,108.9,2026-01-29
+2c9de7fe-0d3a-41db-a363-a79421814c93,36-45,40,103,Female,South,Non-Smoker,Daily,29.92,152.41,True,False,293.81,105.69,2025-12-02
+39c76cf9-9420-4b91-96d8-5470e3e9a2f2,18-25,20,91,Female,South,Smoker,Never,30.68,92.67,False,True,226.38,195.82,2025-02-27
+59c3a54f-2355-4ffb-82df-b572379ed790,60+,78,73,Male,East,Former Smoker,Daily,27.94,137.79,False,False,180.8,102.7,2025-11-14
+2899ad31-d934-487c-ad46-f6b1e7a1ad17,18-25,23,56,Male,East,Former Smoker,Never,22.09,104.85,False,True,239.93,116.6,2025-05-24
+5e94e5c9-4c29-43a3-a33d-488ae04b3841,46-60,55,102,Male,South,Non-Smoker,Daily,24.26,90.33,True,True,250.91,167.36,2025-02-21
+28e915c9-df63-4da6-b8ee-beb24b19f4c4,26-35,35,55,Male,West,Smoker,Rarely,21.17,178.31,False,True,213.12,143.17,2026-02-04
+d303b622-03f6-4a42-b9be-00a3c63fe166,60+,69,101,Other,South,Smoker,Weekly,24.63,91.84,True,True,280.82,90.5,2025-07-26
+ca8580d2-63de-4e31-824e-a31b125053c7,36-45,43,95,Other,South,Former Smoker,Weekly,24.72,110.44,False,False,222.4,128.68,2025-05-28
+cc7445b1-c583-42ab-b6e8-b03b719f6dd4,18-25,24,73,Female,West,Smoker,Rarely,34.79,104.1,True,True,201.35,125.95,2025-03-17
+1da18a98-197a-4587-a323-7740b30e9a32,60+,74,71,Female,East,Smoker,Weekly,33.5,92.38,False,False,276.49,157.62,2025-04-07
+02826741-0c80-47de-8226-6fbe404ee63c,46-60,46,75,Male,North,Non-Smoker,Never,32.86,120.99,False,True,234.06,91.34,2025-08-14
+3369471b-f5d7-4d50-9b23-3fef0af2bcf5,46-60,46,92,Other,East,Former Smoker,Daily,24.58,145.43,False,False,164.19,141.68,2026-01-06
+8f9504ec-110d-421e-bef6-9a6feffd4099,26-35,29,69,Male,West,Former Smoker,Rarely,22.04,141.98,False,False,200.4,84.12,2025-04-24
+5c508be9-b267-4467-a557-8414dc95e5f1,36-45,39,105,Male,North,Smoker,Daily,28.51,173.75,False,False,172.0,114.42,2025-12-18
+65a4c343-adfb-492a-8ea8-4e4825912b6a,18-25,22,101,Male,East,Former Smoker,Weekly,28.4,98.51,True,True,237.35,175.35,2026-01-28
+22534b7b-8d30-42b1-96ce-4c4bde436b65,26-35,33,89,Male,West,Non-Smoker,Daily,26.19,95.14,True,False,174.02,91.93,2025-11-05
+a698ac5a-ad08-4604-9ecb-d1b1ed0dc724,60+,75,52,Male,West,Non-Smoker,Daily,21.62,147.4,False,False,185.34,184.52,2025-08-20
+d6975db8-e5d0-4b82-8e86-9bad04cf44c0,46-60,54,66,Male,South,Smoker,Daily,28.58,103.01,True,False,268.89,151.22,2025-08-19
+8fbad5a5-d7e9-4d1b-afcf-c8bc891a5dbd,46-60,46,68,Other,East,Former Smoker,Daily,34.58,98.4,True,True,285.7,109.51,2025-09-19
+4b6b8f4a-cfeb-4f52-b595-844557bd1d9a,18-25,22,109,Other,East,Smoker,Never,34.79,160.44,True,False,278.82,79.15,2025-04-08
+ac301134-a745-479e-bf14-0f9bd8d60e83,46-60,57,105,Male,South,Smoker,Never,30.81,159.17,True,True,218.75,85.63,2025-09-30
+e60a8f3b-8ad4-4821-aee7-fb182d7bb234,26-35,27,90,Male,North,Smoker,Weekly,34.22,173.89,True,False,227.29,117.38,2026-02-06
+926c7f13-ffe9-4c92-bb57-4dacf641fa5f,36-45,39,71,Female,West,Former Smoker,Never,27.79,143.93,True,True,267.4,139.01,2025-08-20
+a1893b3b-567f-46a0-ac15-774d928e560e,26-35,35,72,Female,North,Smoker,Daily,27.89,159.15,False,False,163.26,179.59,2025-07-25
+0250a435-a0bf-4659-8a26-7f297caa0f5e,26-35,27,103,Male,West,Former Smoker,Weekly,34.23,138.43,False,False,190.96,113.31,2025-12-14
+0c192741-8000-40f5-9084-35176d9ec2f1,26-35,34,87,Female,East,Smoker,Weekly,29.31,157.49,False,False,232.34,70.14,2025-12-11
+11832b30-a92e-48a0-9834-4ca047973280,46-60,55,53,Male,East,Former Smoker,Daily,25.88,100.83,True,False,231.38,83.33,2025-06-10
+3f380992-725c-4424-9627-04befc086bce,46-60,54,92,Other,South,Smoker,Daily,26.96,117.74,True,True,272.39,133.66,2025-02-19
+85f22050-7f93-416d-b8bc-258bb5c2cc9a,46-60,59,46,Other,East,Non-Smoker,Rarely,27.79,127.71,True,False,205.78,131.82,2026-02-01
+9b1c770f-c68c-4097-89da-95c96ef9e101,36-45,45,47,Other,West,Former Smoker,Daily,33.64,147.01,False,True,299.29,177.55,2025-03-18
+ef7230f6-3c44-4174-bbe7-a104e10779e6,26-35,27,58,Other,East,Smoker,Daily,19.44,167.42,True,True,192.65,114.7,2025-05-05
+0f1b9789-8e2e-46b0-9aaf-90bb96d6bbb7,60+,69,82,Female,South,Smoker,Never,32.35,116.63,False,True,272.42,137.82,2025-11-28
+782d3bb2-8de5-4dd3-b3ea-1c746c788853,36-45,38,98,Other,South,Non-Smoker,Rarely,24.06,154.23,True,False,201.16,136.81,2025-05-26
+35ce6dd0-970f-45b8-bc7e-048bd6591fa3,60+,66,107,Female,East,Non-Smoker,Weekly,24.39,179.8,True,False,240.56,128.28,2026-02-02
+a1e186eb-95d8-4312-a155-f658efc98b5b,60+,69,76,Female,North,Former Smoker,Never,23.17,166.62,False,False,224.41,91.08,2025-12-26
+a13f046a-c87e-4b7f-b19c-2eb023c39494,36-45,45,104,Male,South,Smoker,Never,33.86,108.56,True,True,274.74,89.91,2025-03-25
+85797dda-bcb5-4c66-b733-089b40f6d0a4,60+,61,69,Male,East,Smoker,Daily,20.42,129.36,True,False,239.1,119.64,2025-04-20
+74473b31-8a0e-4dc5-b3cd-a5fc4dc52a58,46-60,50,45,Other,North,Smoker,Daily,33.27,94.03,True,False,225.16,136.06,2025-11-16
+726ab62b-dafb-4d5f-b8ad-558c39746795,46-60,50,83,Other,West,Smoker,Never,34.71,158.59,True,True,189.67,86.68,2025-12-14
+7267a4a9-2b2e-4cec-bdcd-dbfd6ca0dad2,46-60,46,99,Other,North,Non-Smoker,Never,27.28,93.01,False,True,258.12,195.89,2025-07-11
+57fdde19-3c6e-46cb-a74f-69368254beb7,60+,62,90,Other,South,Smoker,Never,25.82,133.4,False,True,205.47,153.17,2025-11-15
+60f8751e-686d-4693-bd65-cfc17baf43e1,60+,63,98,Female,South,Former Smoker,Weekly,24.29,172.23,True,True,197.01,176.44,2025-08-02
+d9f46800-f769-47ff-bb22-d81eff9ef1cf,26-35,29,48,Female,East,Smoker,Daily,18.64,174.1,False,True,234.81,174.11,2025-10-24
+d862ad38-fb1f-4c77-bafe-7b092c891bcc,60+,63,69,Other,North,Non-Smoker,Daily,28.62,93.68,True,True,226.29,157.18,2026-01-26
+adcf0452-9b09-4201-b6c2-97e2978a90e7,36-45,40,59,Male,West,Former Smoker,Rarely,32.51,136.01,True,False,194.45,137.75,2025-03-01
+84e4a6ed-7ec4-4be0-8a89-b14d5e8bc6ae,46-60,57,91,Other,East,Non-Smoker,Daily,20.42,150.58,True,True,203.57,154.73,2025-10-24
+59ead77b-059b-4ce7-b53a-b74b0a7fff7c,18-25,24,57,Male,West,Smoker,Never,20.42,119.6,False,False,181.86,106.58,2025-04-29
+69acb8a8-5ad3-47f9-97b2-1cc35ecd0dd3,26-35,34,51,Other,West,Smoker,Rarely,23.76,139.73,False,False,207.04,103.54,2025-10-17
+2c2a0045-db51-4c28-8284-b02834568e8c,36-45,43,93,Male,West,Non-Smoker,Never,23.95,95.4,False,False,155.5,97.3,2025-06-09
+c12a5052-85c2-4ed6-ae45-fa2252f5dcd9,60+,67,77,Other,West,Smoker,Weekly,29.49,112.63,False,True,261.49,162.53,2026-02-04
+9d26aa42-0603-4c3e-bfbf-625da25ef4df,60+,70,48,Female,East,Former Smoker,Never,28.41,127.06,True,True,241.38,147.03,2026-01-26
+d286eac2-4ed0-4dc4-bb68-2600d66e5101,36-45,43,88,Female,South,Former Smoker,Daily,33.97,145.02,True,True,243.17,97.04,2025-06-02
+5802e112-e31d-4424-ae9b-6bf15c813b2e,46-60,51,107,Female,South,Smoker,Rarely,29.61,174.15,True,True,263.6,152.0,2025-10-25
+aead7fdd-0415-4f1b-8565-e6ffd8fb229b,46-60,58,59,Other,West,Non-Smoker,Weekly,26.2,97.28,False,True,257.64,168.09,2025-06-12
+34f7fe7f-f33d-4c82-914e-bfbc74612d5d,36-45,36,64,Female,South,Non-Smoker,Rarely,24.02,109.93,False,False,210.06,156.2,2026-02-06
+14430949-45a5-4586-9f24-b9c2201fde4d,36-45,44,46,Female,West,Former Smoker,Never,24.13,141.36,True,False,213.18,144.86,2025-09-15
+e8da4bbc-7dde-458e-8866-d985f610dc91,18-25,19,87,Other,East,Former Smoker,Weekly,19.44,92.21,True,False,233.7,105.49,2025-05-29
+525dd1d8-79b4-484c-ad88-a3625ac95101,18-25,18,97,Male,West,Smoker,Never,31.0,165.39,False,True,251.54,82.5,2026-01-09
+f149319f-5a57-49cf-9d57-994121bed58e,46-60,56,91,Male,South,Former Smoker,Weekly,26.24,163.81,True,True,290.01,183.6,2025-11-23
+7cdb0c8e-1aa0-4e3b-b7a1-6fc9349be94d,36-45,38,82,Other,North,Non-Smoker,Never,20.96,173.36,True,False,252.66,139.71,2025-08-03
+3539546b-0c4c-4c23-9042-5f2bbe49dcab,60+,78,68,Male,North,Smoker,Daily,25.96,136.91,False,True,203.45,134.94,2025-04-02
+843412f2-f04f-4fda-b49c-84a6ed91bc50,60+,61,107,Other,West,Smoker,Never,23.31,98.3,True,False,293.74,146.02,2025-03-06
+bb7908e4-a65d-442c-98fe-9bf4023d9dff,18-25,20,75,Female,North,Former Smoker,Daily,21.42,98.35,True,False,243.63,190.66,2025-07-27
+7475d0b7-3b4f-41da-a845-8fa1cf0ee973,36-45,39,59,Other,North,Non-Smoker,Weekly,31.89,95.31,False,False,217.13,147.69,2025-06-30
+f2fc217e-75f0-4c26-be29-9d70d64168e8,46-60,60,58,Other,East,Former Smoker,Daily,30.23,116.95,True,False,181.87,89.87,2025-08-18
+d24b32f5-be87-41bb-8e42-af31f4da9a93,26-35,31,71,Female,East,Non-Smoker,Rarely,29.4,120.73,False,False,258.61,184.1,2025-10-06
+fc9fe4ee-61d7-4869-936e-d37cbf28d4eb,60+,77,67,Female,North,Non-Smoker,Daily,30.45,111.95,True,False,167.17,106.73,2025-08-11
+28ebd058-3f59-4eea-93bf-2c422232a91f,46-60,56,81,Other,North,Smoker,Weekly,20.23,94.0,True,False,167.01,152.31,2025-07-07
+1144bc1d-e33e-4d7a-8fae-e4e407ac06f5,36-45,41,47,Female,West,Former Smoker,Daily,34.63,135.76,False,False,285.22,130.82,2025-11-12
+8aa07407-2bae-4290-975e-5d76f08e5d0b,60+,77,45,Male,South,Former Smoker,Never,30.66,119.27,True,True,233.95,162.84,2025-06-15
+a4d0aff0-c903-4be9-9fd0-57bcd61244a3,46-60,52,86,Male,East,Non-Smoker,Never,34.62,148.43,True,True,269.98,127.92,2025-12-24
+a1c1162f-8456-442a-a9cd-9c9e3668b46e,18-25,22,75,Female,North,Non-Smoker,Weekly,22.4,158.54,True,False,284.4,80.27,2025-05-15
+db85e27c-857b-4b8c-b794-b8c094b024d0,60+,70,74,Other,North,Smoker,Never,33.55,136.69,True,False,275.68,140.25,2025-06-25
+9bf125db-f287-4c95-863b-e940e9dd9797,46-60,59,68,Other,North,Former Smoker,Weekly,20.29,122.5,True,False,297.08,163.54,2025-12-05
+c4e6d1e4-8f59-47c9-80b0-4953911b7c5e,26-35,35,70,Other,South,Non-Smoker,Weekly,22.9,162.21,False,True,280.18,87.04,2025-02-28
+12c19c2b-4ec9-43f4-9944-f3c0300987ef,18-25,23,85,Male,North,Non-Smoker,Daily,31.2,144.02,True,True,181.68,192.08,2025-05-23
+aff7bafe-fc46-4b07-813a-6155cc20ded8,18-25,20,50,Male,East,Smoker,Weekly,27.24,118.19,True,False,153.49,164.51,2026-01-12
+35a81d93-8a1b-46db-98a9-f696962545c3,46-60,48,46,Female,North,Non-Smoker,Rarely,33.28,143.38,False,True,207.69,117.06,2025-03-14
+555009e0-dcdc-4219-8a61-ce4b18489c77,46-60,56,73,Male,East,Smoker,Weekly,27.65,99.48,False,False,284.26,95.72,2025-08-12
+29564170-7d1b-46d0-8784-9045097cec9a,36-45,43,92,Other,West,Smoker,Never,33.98,108.18,False,True,299.46,107.46,2025-10-28
+0558f5f8-4fb8-4422-b455-ee314906ad39,36-45,41,99,Male,North,Former Smoker,Never,30.76,135.37,True,True,177.59,75.15,2025-03-17
